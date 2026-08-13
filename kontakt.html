@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt — zatražite ponudu | desco</title>
+<meta name="description" content="Pošaljite upit i dostavite podloge za CAD crtanje, 2D/3D modeliranje, digitalizaciju dokumentacije ili izradu troškovnika.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.desco.hr/kontakt.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="hr_HR">
+<meta property="og:title" content="Kontakt — zatražite ponudu | desco">
+<meta property="og:description" content="Pošaljite upit i dostavite podloge za CAD crtanje, 2D/3D modeliranje, digitalizaciju dokumentacije ili izradu troškovnika.">
+<meta property="og:url" content="https://www.desco.hr/kontakt.html">
+<meta property="og:site_name" content="desco">
+<meta property="og:image" content="https://www.desco.hr/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<a class="skip-link" href="#glavni-sadrzaj">Preskoči na sadržaj</a>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" aria-label="desco — početna">
+      <img class="logo-icon" src="assets/logo-icon-dark.png" alt="" width="38" height="28">
+      <span class="logo-text">desco</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Glavna navigacija">
+      <ul>
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="usluge.html">Usluge</a></li>
+        <li><a href="o-nama.html">O nama</a></li>
+        <li><a href="nacin-rada.html">Način rada</a></li>
+        <li><a href="projekti.html">Projekti</a></li>
+        <li><a href="kontakt.html" class="is-active" aria-current="page">Kontakt</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="kontakt.html" class="btn btn-accent btn-sm header-cta">Zatražite ponudu</a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Otvori navigaciju">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <ul>
+      <li><a href="index.html">Početna</a></li>
+        <li><a href="usluge.html">Usluge</a></li>
+        <li><a href="o-nama.html">O nama</a></li>
+        <li><a href="nacin-rada.html">Način rada</a></li>
+        <li><a href="projekti.html">Projekti</a></li>
+        <li><a href="kontakt.html" class="is-active" aria-current="page">Kontakt</a></li>
+    </ul>
+    <a href="kontakt.html" class="btn btn-accent btn-block">Zatražite ponudu</a>
+  </div>
+</header>
+
+<main id="glavni-sadrzaj">
+
+<section class="page-banner" aria-label="Pošaljite upit i dostavite podloge.">
+  <svg class="page-banner-corner" viewBox="0 0 120 120" aria-hidden="true">
+    <path d="M4 40 L4 4 L40 4" fill="none" stroke="currentColor" stroke-width="1"/>
+    <path d="M80 4 L116 4 L116 40" fill="none" stroke="currentColor" stroke-width="1"/>
+    <circle cx="4" cy="4" r="2" fill="currentColor"/>
+    <circle cx="116" cy="4" r="2" fill="currentColor"/>
+  </svg>
+  <div class="container page-banner-inner">
+    <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Kontakt</p>
+    <h1>Pošaljite upit i dostavite podloge.</h1>
+    <p>Ispunite formular ili nam se javite izravno — javljamo se u najkraćem mogućem roku.</p>
+    <div style="margin-top:26px;">
+      <span class="sheet-badge">LIST 06 / 06</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-label="Kontakt">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <ul class="contact-details">
+          <li>
+            <span class="contact-label">Adresa</span>
+            <span>[ADRESA], [GRAD]</span>
+          </li>
+          <li>
+            <span class="contact-label">E-mail</span>
+            <a href="mailto:[E-MAIL]">[E-MAIL]</a>
+          </li>
+          <li>
+            <span class="contact-label">Telefon</span>
+            <a href="tel:[TELEFON]">[TELEFON]</a>
+          </li>
+          <li>
+            <span class="contact-label">Radno vrijeme</span>
+            <span>[RADNO VRIJEME]</span>
+          </li>
+        </ul>
+      </div>
+
+      <!--
+        Forma je pripremljena za Netlify Forms (data-netlify="true").
+        Nakon deploya na Netlify, prijave se automatski zaprimaju i mogu se
+        proslijediti na e-mail putem Site settings -> Forms -> Notifications.
+        Ako se stranica hostira drugdje, zamijenite ovu formu vanjskim
+        servisom (npr. Formspree, Web3Forms) ili vlastitim API endpointom —
+        detalji u README.md.
+      -->
+      <form class="contact-form reveal" id="contact-form" name="kontakt" method="POST"
+            data-netlify="true" netlify-honeypot="bot-field"
+            enctype="multipart/form-data" action="/hvala.html" novalidate>
+        <input type="hidden" name="form-name" value="kontakt">
+        <p class="visually-hidden">
+          <label>Ne popunjavajte ovo polje ako ste čovjek: <input name="bot-field"></label>
+        </p>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="ime">Ime i prezime <span aria-hidden="true">*</span></label>
+            <input type="text" id="ime" name="ime" required autocomplete="name">
+          </div>
+          <div class="form-field">
+            <label for="tvrtka">Tvrtka</label>
+            <input type="text" id="tvrtka" name="tvrtka" autocomplete="organization">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="email">E-mail <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="form-field">
+            <label for="telefon">Telefon</label>
+            <input type="tel" id="telefon" name="telefon" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="vrsta-usluge">Vrsta usluge <span aria-hidden="true">*</span></label>
+          <select id="vrsta-usluge" name="vrsta-usluge" required>
+            <option value="" disabled selected>Odaberite uslugu</option>
+            <option>CAD crtanje</option>
+            <option>2D/3D modeliranje</option>
+            <option>Digitalizacija dokumentacije</option>
+            <option>Tehnički crteži</option>
+            <option>Troškovnik</option>
+            <option>Tehnička dokumentacija</option>
+            <option>Organizacija dokumentacije</option>
+            <option>Ostalo</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="poruka">Poruka <span aria-hidden="true">*</span></label>
+          <textarea id="poruka" name="poruka" rows="4" required></textarea>
+        </div>
+        <div class="form-field">
+          <label for="upload">Upload dokumentacije</label>
+          <div class="file-upload">
+            <input type="file" id="upload" name="upload" multiple>
+            <label for="upload" class="file-upload-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <span id="file-upload-text">Odaberite datoteke (DWG, DXF, PDF, JPG, PNG)</span>
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-accent btn-block">Pošalji upit</button>
+        <p class="form-note">Vaše dokumente i podatke koristimo isključivo za obradu upita.</p>
+      </form>
+    </div>
+  </div>
+</section></main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-col footer-brand">
+      <img class="logo-footer-full" src="assets/logo-light.png" alt="desco — design + construction">
+      <p>Tehnička obrada, digitalizacija i organizacija građevinske dokumentacije za projektantske urede, izvođače i investitore.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navigacija</h4>
+      <ul>
+        <li><a href="index.html">Početna</a></li>
+        <li><a href="usluge.html">Usluge</a></li>
+        <li><a href="o-nama.html">O nama</a></li>
+        <li><a href="nacin-rada.html">Način rada</a></li>
+        <li><a href="projekti.html">Projekti</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Usluge</h4>
+      <ul>
+        <li><a href="usluge.html">CAD crtanje</a></li>
+        <li><a href="usluge.html">2D/3D modeliranje</a></li>
+        <li><a href="usluge.html">Digitalizacija dokumentacije</a></li>
+        <li><a href="usluge.html">Troškovnici</a></li>
+        <li><a href="usluge.html">Tehnička dokumentacija</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Kontakt</h4>
+      <ul class="footer-contact">
+        <li>[ADRESA], [GRAD]</li>
+        <li><a href="mailto:[E-MAIL]">[E-MAIL]</a></li>
+        <li><a href="tel:[TELEFON]">[TELEFON]</a></li>
+        <li>OIB: [OIB]</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year"></span> desco. Sva prava pridržana.</p>
+    <ul class="footer-legal">
+      <li><a href="#">Politika privatnosti</a></li>
+      <li><a href="#">Kolačići</a></li>
+      <li><a href="#">Impressum</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
